@@ -1,6 +1,6 @@
 # Wardlume Privacy
 
-**Short version: your data stays on your Mac. Wardlume has no analytics and no accounts, and the app itself can't reach the internet. A separate license helper talks to Wardlume's license server, which knows your Mac only by an anonymous ID.**
+**Short version: your data stays on your Mac. The app has no analytics and no accounts, and it can't reach the internet itself. A separate license helper talks to Wardlume's license server, which knows your Mac only by an anonymous ID.**
 
 Wardlume is a local macOS menu-bar app. It doesn't collect your data. To run the trial and your license, a separate license helper sends Wardlume's license server an anonymous ID for your Mac, and, when you activate a key, the key and your Mac's name (see [Network](#network) and [Licenses and purchases](#licenses-and-purchases)).
 
@@ -89,6 +89,12 @@ A network monitor such as **[LuLu](https://objective-see.org/products/lulu.html)
 - Sparkle's downloader appears only when it checks for or downloads an update.
 - Wardlume License Helper appears only at first launch (to start the trial), when you activate or remove a key, for the weekly check, and once a day before you have a license.
 - Little Snitch also shows Wardlume's built-in network policy, which explains each of those connections.
+
+## This website
+
+The website (wardlume.shipronin.com) counts visits with [GoatCounter](https://www.goatcounter.com), a privacy-friendly service run from Ireland. It sets **no cookies** and stores **no IP address** or other personal identifier. It records, in aggregate: which page was opened, the site you came from, your browser and screen size, your country, and clicks on buttons such as Download and Buy. This helps decide what to improve. The Wardlume app sends nothing to it.
+
+To leave yourself out, open any page with `#toggle-goatcounter` at the end of the address, or use an ad blocker.
 
 ## Contact
 
