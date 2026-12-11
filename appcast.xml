@@ -11,7 +11,7 @@
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<h3>Wardlume Pro</h3>
 <ul>
-<li>🪙 <b>Wardlume is now paid.</b> Every feature is free for <b>48 hours</b>, then <b>Pro Lifetime</b> is a one-time <b>$15</b> for up to <b>2 Macs</b>, with every update included. No subscription.</li>
+<li>🪙 <b>Wardlume is now paid.</b> Every feature is free for <b>48 hours</b>, then <b>Pro Lifetime</b> is a one-time purchase for up to <b>2 Macs</b>, with every update included. No subscription. The current price is always on the pricing page.</li>
 <li>🌱 <b>Founders keep Pro free.</b> If you used Wardlume 1.x and update within 90 days of 2.0, Pro is yours free on that Mac, automatically, for the first 100 Macs.</li>
 <li>🔑 <b>The license lives in Settings → License.</b> Paste the key from your purchase email; activating needs the internet once, then Wardlume works offline for up to 45 days between checks. Moving to another Mac is one click: <b>Remove from This Mac</b>, then enter the key there.</li>
 <li>🔒 <b>The app still has no internet access.</b> A separate sandboxed helper talks to the license server, and only with an anonymous ID for this Mac, your key and the Mac name when you activate. The license is a signed file, not a Keychain item.</li>
@@ -20,5 +20,5 @@
 ]]></description>
             <enclosure url="https://github.com/arpitagarwal1301/wardlume/releases/download/v2.0.0/Wardlume-2.0.0.zip" length="4545658" type="application/octet-stream" sparkle:edSignature="LPy0Q1o94uk8X3X6/qyYlYwfE8q6mbA1jdoyakaFupAssHA790MQECkArVT/W5+qu+A/Uzhi5K1qAn7URa/7Bg=="/>
         </item>
-            </channel>
+    </channel>
 </rss>

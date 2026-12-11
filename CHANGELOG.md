@@ -3,7 +3,7 @@
 Downloads for every version are on the [Releases](https://github.com/arpitagarwal1301/wardlume/releases) page. Update with `brew upgrade --cask wardlume`.
 
 ## v2.0.0 — Wardlume Pro · 2026-12-11
-- 🪙 **Wardlume is now paid.** Every feature is free for **48 hours**, then **Pro Lifetime** is a one-time **$15** for up to **2 Macs**, with every update included. No subscription.
+- 🪙 **Wardlume is now paid.** Every feature is free for **48 hours**, then **Pro Lifetime** is a one-time purchase for up to **2 Macs**, with every update included. No subscription. The current price is always on the pricing page.
 - 🌱 **Founders keep Pro free.** If you used Wardlume 1.x and update within 90 days of 2.0, Pro is yours free on that Mac, automatically, for the first 100 Macs.
 - 🔑 **The license lives in Settings → License.** Paste the key from your purchase email; activating needs the internet once, then Wardlume works offline for up to 45 days between checks. Moving to another Mac is one click: **Remove from This Mac**, then enter the key there.
 - 🔒 **The app still has no internet access.** A separate sandboxed helper talks to the license server, and only with an anonymous ID for this Mac, your key and the Mac name when you activate. The license is a signed file, not a Keychain item.
