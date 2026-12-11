@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/arpitagarwal1301/wardlume/releases/latest"><img src="https://img.shields.io/github/v/release/arpitagarwal1301/wardlume?style=flat-square&label=download" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/platform-macOS%20Tahoe%2026+-lightgrey.svg?style=flat-square" alt="Platform: macOS Tahoe 26+">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-blue?style=flat-square" alt="License: PolyForm Noncommercial 1.0.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary-blue?style=flat-square" alt="License: proprietary"></a>
 </p>
 
 > Cast a watching ward over your Mac. See your AI agents work. Intruders can't.
@@ -28,10 +28,14 @@
 - ⏱️ **Auto-ward when idle** — optionally casts the ward after 1–15 minutes without keyboard or mouse input, with a 10-second countdown you cancel by moving the mouse. Off by default.
 - 🚀 **Launch at login** — starts quietly in the menu bar when you log in, so it's always ready. On by default; toggle it in **Settings → Automation**.
 - 🖥️ **Multi-display aware** — the ward appears on the display you activate it from. Other monitors stay visible but locked (or blacked out, your choice), and plugging or unplugging a monitor never unlocks it.
-- 🔒 **Local-only, and provably so** — the app is sandboxed with **no network entitlement**, so macOS blocks it from the internet. No analytics, no accounts, nothing leaves your Mac. **Settings → Overview → Privacy & trust** shows this live, and one Terminal command lets you [verify it yourself](PRIVACY.md#verify-it-yourself).
+- 🔒 **Local-only, and provably so** — the app is sandboxed with **no network entitlement**, so macOS blocks it from the internet. No analytics, no accounts. A separate license helper checks your trial or license, sending only an anonymous ID for your Mac (plus your key when you activate). **Settings → Overview → Privacy & trust** shows this live, and one Terminal command lets you [verify it yourself](PRIVACY.md#verify-it-yourself).
 - 🔄 **In-app updates** — signed updates via the open-source [Sparkle](https://sparkle-project.org) updater, whose downloader runs in its own sandbox. Wardlume asks once before checking automatically, and the update dialog lets you turn automatic installs on or off. You can also change both in **Settings → Advanced**.
 
-> Wardlume isn't notarized by Apple yet. **Homebrew is the cleanest install** — it sidesteps the Gatekeeper "damaged" prompt entirely. The direct downloads work too, with one small one-time step.
+## Install
+
+Every feature is free for **48 hours** (the trial needs the internet once, to start). Then buy **Wardlume Pro Lifetime** once, for up to 2 Macs, on the [pricing page](https://wardlume.shipronin.com/pricing).
+
+> **Wardlume is signed but not notarized by Apple yet.** **Homebrew is the cleanest install** — it sidesteps the Gatekeeper prompt entirely. The direct downloads work too, with one small one-time step: [Open Anyway](#if-macos-blocks-the-first-launch).
 
 ### Homebrew (recommended)
 
@@ -45,17 +49,28 @@ Installs cleanly — no "damaged" prompt, no quarantine cleanup. Homebrew 6+ req
 
 ### Installer (`.pkg`)
 
-1. Download **`Wardlume-1.9.0.pkg`** from the [latest release](https://github.com/arpitagarwal1301/wardlume/releases/latest).
-2. Open it; if macOS calls it "unidentified," **right-click → Open** (or System Settings → Privacy & Security → **Open Anyway**) once.
+1. Download **`Wardlume-2.0.0.pkg`** from the [latest release](https://github.com/arpitagarwal1301/wardlume/releases/latest).
+2. Open it. If macOS blocks it, use [Open Anyway](#if-macos-blocks-the-first-launch) once.
 3. Click through the installer — Wardlume lands in Applications and opens normally.
 
 ### Disk image (`.dmg`)
 
-1. Download `Wardlume-1.9.0.dmg` and drag **Wardlume** into Applications.
-2. macOS will say **"Wardlume is damaged"** — it isn't; unsigned downloads are just quarantined. Clear it once:
-   ```bash
-   xattr -dr com.apple.quarantine /Applications/Wardlume.app
-   ```
+1. Download `Wardlume-2.0.0.dmg` and drag **Wardlume** into Applications.
+2. Open Wardlume. If macOS blocks it, use [Open Anyway](#if-macos-blocks-the-first-launch) once.
+
+### If macOS blocks the first launch
+
+Because Wardlume isn't notarized yet, macOS stops the first launch of a direct download. Once:
+
+1. Open Wardlume, and click **Done** in the message that it can't be verified.
+2. Open **System Settings → Privacy & Security** and scroll to **Security**.
+3. Next to the message about Wardlume, click **Open Anyway**, then confirm with **Open Anyway** and your password or Touch ID.
+
+If macOS says **"Wardlume is damaged"** instead, it isn't: downloads that aren't notarized are quarantined. Clear the flag once:
+
+```bash
+xattr -dr com.apple.quarantine /Applications/Wardlume.app
+```
 
 > Requires **macOS Tahoe 26+** on Apple Silicon.
 
@@ -102,7 +117,7 @@ Photos stay on your Mac and can't leave it, because the app has no internet acce
 
 **No, not by default.** The default **Clear glass** ward is a see-through window: macOS draws your desktop beneath it, and Wardlume never captures a pixel. Screen Recording is only for the optional **Live glass** look (a refracting glass), which asks for it only when you pick it. If you do, Wardlume can't send what it sees anywhere:
 
-- **No internet, enforced by macOS.** The app is sandboxed with no network entitlement, so macOS refuses every connection it tries. Updates are fetched by Sparkle's separate open-source downloader, which has its own sandbox and only downloads the public update feed and signed updates.
+- **No internet, enforced by macOS.** The app is sandboxed with no network entitlement, so macOS refuses every connection it tries. Updates are fetched by Sparkle's separate open-source downloader, and your license is checked by a separate license helper; each has its own sandbox, and neither can see your screen.
 - **Captures only while a Live glass ward is up.** Frames go straight to the GPU to draw the glass and are never saved or recorded. macOS's recording indicator shows exactly when capture is on.
 - **Check it yourself.** Settings → Overview → **Privacy & trust** shows these facts live, or run `codesign -d --entitlements - /Applications/Wardlume.app` and look for the missing `network.client`. See [Privacy → Verify it yourself](PRIVACY.md#verify-it-yourself), including how to confirm it with LuLu or Little Snitch.
 </details>
@@ -138,9 +153,9 @@ First turn off **Settings → Automation → Launch at login** (or remove Wardlu
 </details>
 
 <details>
-<summary><b>Is it free?</b></summary>
+<summary><b>How much does it cost?</b></summary>
 
-Yes, for any **noncommercial** use (personal, study, hobby, nonprofit). Commercial use needs a license. See [Terms](TERMS.md).
+Every feature is free for 48 hours. Then **Wardlume Pro Lifetime** is one payment for up to 2 Macs, with every update included; see [Pricing](https://wardlume.shipronin.com/pricing). Wardlume doesn't offer refunds, so please try it first. Macs that update from 1.x in the first 90 days after 2.0 get Pro free as Founders (first 100 Macs). See [Terms](TERMS.md) and the [Refund Policy](REFUNDS.md).
 </details>
 
 ## Support
@@ -148,7 +163,6 @@ Yes, for any **noncommercial** use (personal, study, hobby, nonprofit). Commerci
 - 📘 **Docs & troubleshooting:** [wardlume.github.io/support](https://wardlume.github.io/support).
 - 🐛 **Found a bug or have an idea?** [Open an issue](https://github.com/arpitagarwal1301/wardlume/issues/new/choose).
 - 💬 **Questions:** [Discussions](https://github.com/arpitagarwal1301/wardlume/discussions).
-- 💚 **Enjoying Wardlume?** [Sponsor its development](https://github.com/sponsors/arpitagarwal1301).
 
 ## More
 
@@ -156,7 +170,7 @@ Yes, for any **noncommercial** use (personal, study, hobby, nonprofit). Commerci
 - [Changelog](CHANGELOG.md) — what's new in each version
 - [PermissionPilot](https://github.com/arpitagarwal1301/PermissionPilot) — the zero-dependency SwiftUI permissions/onboarding SDK behind Wardlume's setup wizard (also ours, MIT)
 - [Privacy](PRIVACY.md) · [Terms](TERMS.md)
-- [License](LICENSE) — PolyForm Noncommercial 1.0.0 (noncommercial use; commercial use reserved)
+- [License](LICENSE) — proprietary from 2.0, under the [Terms](TERMS.md); 1.x copies stay PolyForm Noncommercial 1.0.0
 
 ---
 
