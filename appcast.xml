@@ -3,6 +3,28 @@
     <channel>
         <title>Wardlume</title>
         <item>
+            <title>2.0.1</title>
+            <pubDate>Sat, 12 Dec 2026 20:40:02 +0530</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Notarized, and a 7-day trial</h3>
+<ul>
+<li>✅ <b>Notarized by Apple.</b> Wardlume is signed with a verified Apple Developer ID and notarized, so it opens without security warnings. No more Open Anyway.</li>
+<li>📦 <b>Easier install.</b> The disk image shows &quot;Drag Wardlume to Applications&quot;, and Wardlume runs only from Applications, so updates and Launch at login always work. The installer (.pkg) is still the quickest way.</li>
+<li>⏳ <b>The free trial is now 7 days</b>, with every feature. Settings shows the time left in days and hours, and Wardlume reminds you 2 days and 1 day before it ends.</li>
+<li>💬 <b>Help &amp; Support</b> is one click away, in the menu bar and at the bottom of Settings.</li>
+<li>🔒 <b>The lock screen</b> shows &quot;Press ⌘⇧U to unlock&quot; straight away, with a quieter Wardlume mark in the corner.</li>
+<li>🪟 <b>Settings and prompts follow you</b> to the Space you&#x27;re on, even over a full-screen app.</li>
+<li>🐛 <b>Fixed:</b> the menu bar&#x27;s Auto-ward and Ward look submenus could appear greyed out.</li>
+<li>🍺 <b>Homebrew is retired.</b> Install from the website instead.</li>
+<li>↻ <b>On an earlier version?</b> Install 2.0.1 from the website; macOS asks for Wardlume&#x27;s permissions once more.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/arpitagarwal1301/wardlume/releases/download/v2.0.1/Wardlume-2.0.1.zip" length="4599499" type="application/octet-stream" sparkle:edSignature="L0uYz+KoQt9Y4qiuuGrw2o/fnl/A3IXQj/Zk7vtD9Gray4uAczwmRrIFSBhJRfCgFIxSmrNQQ21gh+McBtq2Bw=="/>
+        </item>
+        <item>
             <title>2.0.0</title>
             <pubDate>Fri, 11 Dec 2026 06:19:30 +0530</pubDate>
             <sparkle:version>15</sparkle:version>

@@ -1,6 +1,17 @@
 # Changelog
 
-Downloads for every version are on the [Releases](https://github.com/arpitagarwal1301/wardlume/releases) page. Update with `brew upgrade --cask wardlume`.
+Downloads for every version are on the [Releases](https://github.com/arpitagarwal1301/wardlume/releases) page. Wardlume updates itself.
+
+## v2.0.1 — Notarized, and a 7-day trial · 2026-12-12
+- ✅ **Notarized by Apple.** Wardlume is signed with a verified Apple Developer ID and notarized, so it opens without security warnings. No more Open Anyway.
+- 📦 **Easier install.** The disk image shows "Drag Wardlume to Applications", and Wardlume runs only from Applications, so updates and Launch at login always work. The installer (.pkg) is still the quickest way.
+- ⏳ **The free trial is now 7 days**, with every feature. Settings shows the time left in days and hours, and Wardlume reminds you 2 days and 1 day before it ends.
+- 💬 **Help & Support** is one click away, in the menu bar and at the bottom of Settings.
+- 🔒 **The lock screen** shows "Press ⌘⇧U to unlock" straight away, with a quieter Wardlume mark in the corner.
+- 🪟 **Settings and prompts follow you** to the Space you're on, even over a full-screen app.
+- 🐛 **Fixed:** the menu bar's Auto-ward and Ward look submenus could appear greyed out.
+- 🍺 **Homebrew is retired.** Install from the website instead.
+- ↻ **On an earlier version?** Install 2.0.1 from the website; macOS asks for Wardlume's permissions once more.
 
 ## v2.0.0 — Wardlume Pro · 2026-12-11
 - 🪙 **Wardlume is now paid.** Every feature is free for **48 hours**, then **Pro Lifetime** is a one-time purchase for up to **2 Macs**, with every update included. No subscription. The current price is always on the pricing page.

@@ -35,32 +35,17 @@
 
 Every feature is free during the **free trial** (it needs the internet once, to start). Then buy **Wardlume Pro Lifetime** once, for up to 2 of your Macs, on the [pricing page](https://wardlume.shipronin.com/pricing).
 
-> **Wardlume is signed but not notarized by Apple yet.** The first launch needs one small one-time step: [Open Anyway](#if-macos-blocks-the-first-launch).
+> Wardlume is signed with a verified Apple Developer ID and notarized by Apple, which checks every release for known malware. It opens without security warnings.
 
 ### Installer (`.pkg`)
 
-1. Download **`Wardlume-2.0.0.pkg`** from the [latest release](https://github.com/arpitagarwal1301/wardlume/releases/latest).
-2. Open it. If macOS blocks it, use [Open Anyway](#if-macos-blocks-the-first-launch) once.
-3. Click through the installer — Wardlume lands in Applications and opens normally.
+1. Download **`Wardlume-2.0.1.pkg`** from the [latest release](https://github.com/arpitagarwal1301/wardlume/releases/latest).
+2. Open it and click through the installer. Wardlume lands in Applications and opens.
 
 ### Disk image (`.dmg`)
 
-1. Download `Wardlume-2.0.0.dmg` and drag **Wardlume** into Applications.
-2. Open Wardlume. If macOS blocks it, use [Open Anyway](#if-macos-blocks-the-first-launch) once.
-
-### If macOS blocks the first launch
-
-Because Wardlume isn't notarized yet, macOS stops the first launch of a direct download. Once:
-
-1. Open Wardlume, and click **Done** in the message that it can't be verified.
-2. Open **System Settings → Privacy & Security** and scroll to **Security**.
-3. Next to the message about Wardlume, click **Open Anyway**, then confirm with **Open Anyway** and your password or Touch ID.
-
-If macOS says **"Wardlume is damaged"** instead, it isn't: downloads that aren't notarized are quarantined. Clear the flag once:
-
-```bash
-xattr -dr com.apple.quarantine /Applications/Wardlume.app
-```
+1. Download `Wardlume-2.0.1.dmg` and open it.
+2. Drag **Wardlume** onto **Applications**, then open it from Applications. Wardlume runs only from there, so it can update itself.
 
 > Requires **macOS Tahoe 26+** on Apple Silicon.
 
