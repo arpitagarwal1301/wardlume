@@ -1,6 +1,6 @@
 # Changelog
 
-Downloads for every version are on the [Releases](https://github.com/arpitagarwal1301/wardlume/releases) page. Wardlume updates itself.
+Download the latest version from the [website](https://wardlume.shipronin.com/download). Wardlume updates itself.
 
 ## v2.0.1 — Notarized, and a 7-day trial · 2026-12-12
 - ✅ **Notarized by Apple.** Wardlume is signed with a verified Apple Developer ID and notarized, so it opens without security warnings. No more Open Anyway.
