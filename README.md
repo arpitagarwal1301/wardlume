@@ -35,17 +35,7 @@
 
 Every feature is free during the **free trial** (it needs the internet once, to start). Then buy **Wardlume Pro Lifetime** once, for up to 2 of your Macs, on the [pricing page](https://wardlume.shipronin.com/pricing).
 
-> **Wardlume is signed but not notarized by Apple yet.** **Homebrew is the cleanest install** — it sidesteps the Gatekeeper prompt entirely. The direct downloads work too, with one small one-time step: [Open Anyway](#if-macos-blocks-the-first-launch).
-
-### Homebrew (recommended)
-
-```sh
-brew tap arpitagarwal1301/tap
-brew trust arpitagarwal1301/tap
-brew install --cask wardlume
-```
-
-Installs cleanly — no "damaged" prompt, no quarantine cleanup. Homebrew 6+ requires trusting a third-party tap once before installing from it; on older Homebrew, `brew trust` doesn't exist and isn't needed — just skip that line.
+> **Wardlume is signed but not notarized by Apple yet.** The first launch needs one small one-time step: [Open Anyway](#if-macos-blocks-the-first-launch).
 
 ### Installer (`.pkg`)
 
@@ -149,7 +139,7 @@ Open **Settings → Lock & unlock → Unlock with Apple Watch** and follow the s
 <details>
 <summary><b>How do I uninstall?</b></summary>
 
-First turn off **Settings → Automation → Launch at login** (or remove Wardlume in System Settings → General → Login Items). Then run `brew uninstall --cask wardlume`, or quit Wardlume and drag it from Applications to the Trash.
+First turn off **Settings → Automation → Launch at login** (or remove Wardlume in System Settings → General → Login Items). Then quit Wardlume and drag it from Applications to the Trash.
 </details>
 
 <details>
