@@ -4,7 +4,7 @@
 
 ## Try it first
 
-Every Mac gets a **48-hour free trial** with every feature. No card is needed. Please make sure Wardlume works on your Mac and fits how you work before you buy.
+Every Mac gets a **free trial** with every feature. No card is needed. Please make sure Wardlume works on your Mac and fits how you work before you buy.
 
 ## Refund requests
 

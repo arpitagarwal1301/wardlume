@@ -4,7 +4,7 @@ These terms cover your use of the Wardlume app, from version 2.0 on, and any lic
 
 ## Free trial
 
-Every Mac gets one **48-hour free trial** with every feature. No card or account is needed, but starting the trial needs an internet connection once. Reinstalling Wardlume or adding a macOS user doesn't start a new trial. When the trial ends, Wardlume shows **"trial ended"**: you need a license to start the ward. Your settings are kept.
+Every Mac gets one **free trial** with every feature, for the length shown on the [Pricing page](https://wardlume.shipronin.com/pricing). No card or account is needed, but starting the trial needs an internet connection once. Reinstalling Wardlume or adding a macOS user doesn't start a new trial. When the trial ends, Wardlume shows **"trial ended"**: you need a license to start the ward. Your settings are kept.
 
 ## Buying a license
 
@@ -37,7 +37,7 @@ To thank people who used Wardlume before it was paid: for **90 days after Wardlu
 
 ## Refunds
 
-**Wardlume doesn't offer refunds.** Please try Wardlume free for 48 hours first: the trial includes every feature. If you're charged twice for the same purchase by mistake, we'll have the extra charge refunded.
+**Wardlume doesn't offer refunds.** Please try Wardlume free first: the trial includes every feature. If you're charged twice for the same purchase by mistake, we'll have the extra charge refunded.
 
 Dodo Payments sells Wardlume as our reseller, so any refund request is decided by Dodo Payments under its [buyer terms](https://dodopayments.com/legal/buyer-terms). Nothing here takes away rights you have under consumer law where you live. See the [Refund Policy](REFUNDS.md).
 
