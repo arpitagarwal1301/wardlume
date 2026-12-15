@@ -1,6 +1,6 @@
 # Wardlume Terms of Use
 
-These terms cover your use of the Wardlume app, from version 2.0 on, and any license you buy for it. Wardlume is made by Arpit Agarwal, an independent developer in India ("we", "us"). By installing or using Wardlume, you agree to these terms.
+These terms cover your use of the Wardlume app, from version 2.0 on, and any license you buy for it. Wardlume is made by Ship Ronin, a trade name of Arpit Agarwal, an independent developer in India ("we", "us"). By installing or using Wardlume, you agree to these terms.
 
 ## Free trial
 
