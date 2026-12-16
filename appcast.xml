@@ -34,7 +34,7 @@
             <description><![CDATA[<h3>Wardlume Pro</h3>
 <ul>
 <li>🪙 <b>Wardlume is now paid.</b> Every feature is free for <b>48 hours</b>, then <b>Pro Lifetime</b> is a one-time purchase for up to <b>2 Macs</b>, with every update included. No subscription. The current price is always on the pricing page.</li>
-<li>🌱 <b>Founders keep Pro free.</b> If you used Wardlume 1.x and update within 90 days of 2.0, Pro is yours free on that Mac, automatically, for the first 100 Macs.</li>
+<li>🌱 <b>Founders keep Pro free.</b> If you used Wardlume 1.x and update within 90 days of 2.0, Pro is yours free on that Mac, automatically, while places last.</li>
 <li>🔑 <b>The license lives in Settings → License.</b> Paste the key from your purchase email; activating needs the internet once, then Wardlume works offline for up to 45 days between checks. Moving to another Mac is one click: <b>Remove from This Mac</b>, then enter the key there.</li>
 <li>🔒 <b>The app still has no internet access.</b> A separate sandboxed helper talks to the license server, and only with an anonymous ID for this Mac, your key and the Mac name when you activate. The license is a signed file, not a Keychain item.</li>
 <li>💗 <b>The &quot;Support Wardlume&quot; sponsor button is gone</b>, with our thanks.</li>

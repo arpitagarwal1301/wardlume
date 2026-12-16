@@ -130,7 +130,7 @@ First turn off **Settings → Automation → Launch at login** (or remove Wardlu
 <details>
 <summary><b>How much does it cost?</b></summary>
 
-Every feature is free during the free trial. Then **Wardlume Pro Lifetime** is one payment for up to 2 of your Macs, with every update included; see [Pricing](https://wardlume.shipronin.com/pricing). Wardlume doesn't offer refunds, so please try it first. Macs that update from 1.x in the first 90 days after 2.0 get Pro free as Founders (first 100 Macs). See [Terms](TERMS.md) and the [Refund Policy](REFUNDS.md).
+Every feature is free during the free trial. Then **Wardlume Pro Lifetime** is one payment for up to 2 of your Macs, with every update included; see [Pricing](https://wardlume.shipronin.com/pricing). Wardlume doesn't offer refunds, so please try it first. Macs that update from 1.x in the first 90 days after 2.0 get Pro free as Founders (while places last). See [Terms](TERMS.md) and the [Refund Policy](REFUNDS.md).
 </details>
 
 ## Support
