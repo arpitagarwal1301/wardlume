@@ -26,7 +26,7 @@ Activating needs an internet connection. After that, Wardlume checks the license
 
 ## Founder licenses
 
-To thank people who used Wardlume before it was paid: for **90 days after Wardlume 2.0 is released**, a Mac that updates from a 1.x version gets Pro **for free**, as a Founder license, for the first **100 Macs**. It's claimed automatically the first time 2.0 runs on that Mac. A Founder license covers that one Mac, can't be moved to another, and otherwise works like Pro, on these same terms.
+To thank people who used Wardlume before it was paid: for **90 days after Wardlume 2.0 is released**, a Mac that updates from a 1.x version gets Pro **for free**, as a Founder license, while places last. It's claimed automatically the first time 2.0 runs on that Mac. A Founder license covers that one Mac, can't be moved to another, and otherwise works like Pro, on these same terms.
 
 ## What you may not do
 
