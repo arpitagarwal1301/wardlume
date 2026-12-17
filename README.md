@@ -39,12 +39,12 @@ Every feature is free during the **free trial** (it needs the internet once, to 
 
 ### Installer (`.pkg`)
 
-1. Download **`Wardlume-2.0.1.pkg`** from the [latest release](https://github.com/arpitagarwal1301/wardlume/releases/latest).
+1. Download **`Wardlume-2.0.2.pkg`** from the [latest release](https://github.com/arpitagarwal1301/wardlume/releases/latest).
 2. Open it and click through the installer. Wardlume lands in Applications and opens.
 
 ### Disk image (`.dmg`)
 
-1. Download `Wardlume-2.0.1.dmg` and open it.
+1. Download `Wardlume-2.0.2.dmg` and open it.
 2. Drag **Wardlume** onto **Applications**, then open it from Applications. Wardlume runs only from there, so it can update itself.
 
 > Requires **macOS Tahoe 26+** on Apple Silicon.
@@ -64,7 +64,7 @@ On first launch a **guided setup** (built on [PermissionPilot](https://github.co
 
 | Permission | Why |
 |---|---|
-| **Accessibility** | Lock the keyboard, mouse, and trackpad |
+| **Accessibility** (macOS 27.3 and later: **System & App Protection Override**) | Lock the keyboard, mouse, and trackpad |
 | **Input Monitoring** | Detect intrusion attempts |
 | **Screen Recording** *(optional)* | Only for the **Live glass** look: render the live desktop through refracting glass (never saved or transmitted). The default Clear glass doesn't need it. |
 | **Camera** *(optional)* | Only for **Intruder photo** (off by default) |
@@ -74,6 +74,8 @@ Choose Live glass later and Wardlume explains what Screen Recording is used for 
 Once Screen Recording is granted, macOS may also ask one time whether Wardlume can **"bypass the system private window picker"** to capture the screen directly. Wardlume triggers this at launch, before any ward is up, so you can click **Allow** right away.
 
 Keeping your Mac awake needs **no permission** — it uses a standard power assertion (the same mechanism as `caffeinate`), held only while the ward is active.
+
+**On macOS 27.3 or later,** setup walks you through it one step at a time: first what macOS is about to show, then how to add Wardlume with **+**. Choose **Override System Protections**, not Choose Apps: with Choose Apps, Wardlume can't block your keyboard and mouse, so it won't cast a ward. Wardlume then reopens by itself, and Input Monitoring comes with it. If you picked Choose Apps, setup shows you how to change it. macOS shows a long red warning; setup answers it line by line, and [the FAQ explains why](#faq).
 
 Clicking **Enable** adds Wardlume to that permission's list in System Settings, so you usually just flip the switch. A small helper floats beside System Settings with a draggable Wardlume icon in case it isn't listed, and closes itself once the permission is on. The wizard re-checks live as you grant and offers a one-click **Quit & Reopen** for the grants macOS only applies after a relaunch. If a permission goes missing later, the menu bar shows **Finish permissions setup…** to reopen it — and when everything is granted, opening Wardlume lands on **Settings → Overview** instead.
 
@@ -95,6 +97,18 @@ Photos stay on your Mac and can't leave it, because the app has no internet acce
 - **No internet, enforced by macOS.** The app is sandboxed with no network entitlement, so macOS refuses every connection it tries. Updates are fetched by Sparkle's separate open-source downloader, and your license is checked by a separate license helper; each has its own sandbox, and neither can see your screen.
 - **Captures only while a Live glass ward is up.** Frames go straight to the GPU to draw the glass and are never saved or recorded. macOS's recording indicator shows exactly when capture is on.
 - **Check it yourself.** Settings → Overview → **Privacy & trust** shows these facts live, or run `codesign -d --entitlements - /Applications/Wardlume.app` and look for the missing `network.client`. See [Privacy → Verify it yourself](PRIVACY.md#verify-it-yourself), including how to confirm it with LuLu or Little Snitch.
+</details>
+
+<details>
+<summary><b>Why does macOS 27.3 show a big red warning during setup?</b></summary>
+
+Blocking the keyboard and mouse needs **System & App Protection Override**. macOS has one warning for every app that needs it, and it lists everything such an app *could* do, not what Wardlume does:
+
+- **Your keyboard and mouse** are used only to block them, while the ward is up. What you type is never recorded.
+- **Your photos, messages, and browsing history** are left alone. Wardlume only opens a picture or sound you choose for it yourself, and has no code that controls other apps.
+- **The app has no internet access,** and macOS enforces that. Only the separate license helper and updater go online, and neither has this permission.
+
+To take the permission back, select Wardlume in that list and click **−**. The ward then won't start.
 </details>
 
 <details>

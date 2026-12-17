@@ -2,6 +2,12 @@
 
 Download the latest version from the [website](https://wardlume.shipronin.com/download). Wardlume updates itself.
 
+## v2.0.2 — Ready for macOS 27.3 · 2026-12-17
+- 🔐 **Setup matches macOS 27.3.** Apple renamed the Accessibility permission to **System & App Protection Override** and changed how you allow it. Setup now goes one step at a time, tells you about Apple's red warning before it appears, and answers it line by line. Wardlume reopens by itself when you're done. Input Monitoring comes with it, so there's one permission to allow instead of two.
+- 🛟 **Fixed: a ward that didn't block input.** On macOS 27.3, choosing **Choose Apps** instead of **Override System Protections** let the ward appear without locking the keyboard and mouse. Wardlume now refuses to cast that ward and shows how to fix the permission.
+- ⌨️ **Fixed:** clicking the floating setup helper stopped your typing until you closed it.
+- ✅ **Already set up?** If you allowed Wardlume before updating to macOS 27.3, there's nothing to do.
+
 ## v2.0.1 — Notarized, and a 7-day trial · 2026-12-12
 - ✅ **Notarized by Apple.** Wardlume is signed with a verified Apple Developer ID and notarized, so it opens without security warnings. No more Open Anyway.
 - 📦 **Easier install.** The disk image shows "Drag Wardlume to Applications", and Wardlume runs only from Applications, so updates and Launch at login always work. The installer (.pkg) is still the quickest way.
