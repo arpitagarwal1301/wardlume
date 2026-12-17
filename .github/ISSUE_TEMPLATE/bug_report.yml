@@ -18,7 +18,7 @@ body:
     id: macos-version
     attributes:
       label: macOS version
-      placeholder: "macOS Tahoe 26.1"
+      placeholder: "macOS Tahoe 26.5"
     validations:
       required: true
   - type: dropdown

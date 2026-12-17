@@ -2,6 +2,12 @@
 
 Download the latest version from the [website](https://wardlume.shipronin.com/download). Wardlume updates itself.
 
+## v2.0.3 — Light theme and accent colors · 2026-12-17
+- 🎨 **Light and dark themes.** The new **Settings → Appearance** page has **Match System**, **Light** and **Dark**. Match System is the default, so if your Mac is in Light mode, Settings is now light too. Wardlume's prompts, permission setup and update windows follow your choice; the ward itself stays dark.
+- 🟣 **Pick an accent color:** Teal, Blue, Violet or Graphite.
+- 👓 **Easier to read.** Small text and button labels have more contrast, and switches line up on the right.
+- 🔐 **Fixed:** on macOS 27.3, setup for Screen Recording and Input Monitoring asked you to drag Wardlume into the list, which macOS no longer allows. It now points to the **+** button.
+
 ## v2.0.2 — Ready for macOS 27.3 · 2026-12-17
 - 🔐 **Setup matches macOS 27.3.** Apple renamed the Accessibility permission to **System & App Protection Override** and changed how you allow it. Setup now goes one step at a time, tells you about Apple's red warning before it appears, and answers it line by line. Wardlume reopens by itself when you're done. Input Monitoring comes with it, so there's one permission to allow instead of two.
 - 🛟 **Fixed: a ward that didn't block input.** On macOS 27.3, choosing **Choose Apps** instead of **Override System Protections** let the ward appear without locking the keyboard and mouse. Wardlume now refuses to cast that ward and shows how to fix the permission.

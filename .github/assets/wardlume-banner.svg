@@ -28,7 +28,7 @@
 
   <g>
     <rect x="70" y="58" width="196" height="38" rx="19" fill="none" stroke="#34c98e" stroke-opacity="0.5"/>
-    <text x="168" y="83" text-anchor="middle" font-family="-apple-system, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#6fe3b4" letter-spacing="0.5">macOS Tahoe 26+</text>
+    <text x="168" y="83" text-anchor="middle" font-family="-apple-system, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#6fe3b4" letter-spacing="0.5">macOS 26.5 or later</text>
 
     <text x="68" y="190" font-family="-apple-system, Helvetica, sans-serif" font-size="88" font-weight="800" fill="#ffffff" letter-spacing="-1">Wardlume</text>
 

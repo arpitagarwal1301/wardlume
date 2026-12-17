@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/arpitagarwal1301/wardlume/releases/latest"><img src="https://img.shields.io/github/v/release/arpitagarwal1301/wardlume?style=flat-square&label=download" alt="Latest release"></a>
-  <img src="https://img.shields.io/badge/platform-macOS%20Tahoe%2026+-lightgrey.svg?style=flat-square" alt="Platform: macOS Tahoe 26+">
+  <img src="https://img.shields.io/badge/platform-macOS%2026.5+-lightgrey.svg?style=flat-square" alt="Platform: macOS 26.5+">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary-blue?style=flat-square" alt="License: proprietary"></a>
 </p>
 
@@ -39,15 +39,15 @@ Every feature is free during the **free trial** (it needs the internet once, to 
 
 ### Installer (`.pkg`)
 
-1. Download **`Wardlume-2.0.2.pkg`** from the [latest release](https://github.com/arpitagarwal1301/wardlume/releases/latest).
+1. Download **`Wardlume-2.0.3.pkg`** from the [latest release](https://github.com/arpitagarwal1301/wardlume/releases/latest).
 2. Open it and click through the installer. Wardlume lands in Applications and opens.
 
 ### Disk image (`.dmg`)
 
-1. Download `Wardlume-2.0.2.dmg` and open it.
+1. Download `Wardlume-2.0.3.dmg` and open it.
 2. Drag **Wardlume** onto **Applications**, then open it from Applications. Wardlume runs only from there, so it can update itself.
 
-> Requires **macOS Tahoe 26+** on Apple Silicon.
+> Requires **macOS 26.5 Tahoe or later** on Apple Silicon.
 
 ## Usage
 
@@ -77,7 +77,7 @@ Keeping your Mac awake needs **no permission** — it uses a standard power asse
 
 **On macOS 27.3 or later,** setup walks you through it one step at a time: first what macOS is about to show, then how to add Wardlume with **+**. Choose **Override System Protections**, not Choose Apps: with Choose Apps, Wardlume can't block your keyboard and mouse, so it won't cast a ward. Wardlume then reopens by itself, and Input Monitoring comes with it. If you picked Choose Apps, setup shows you how to change it. macOS shows a long red warning; setup answers it line by line, and [the FAQ explains why](#faq).
 
-Clicking **Enable** adds Wardlume to that permission's list in System Settings, so you usually just flip the switch. A small helper floats beside System Settings with a draggable Wardlume icon in case it isn't listed, and closes itself once the permission is on. The wizard re-checks live as you grant and offers a one-click **Quit & Reopen** for the grants macOS only applies after a relaunch. If a permission goes missing later, the menu bar shows **Finish permissions setup…** to reopen it — and when everything is granted, opening Wardlume lands on **Settings → Overview** instead.
+Clicking **Enable** adds Wardlume to that permission's list in System Settings, so you usually just flip the switch. A small helper floats beside System Settings and shows how to add Wardlume in case it isn't listed (by dragging its icon in, or with **+** on macOS 27.3 and later), and closes itself once the permission is on. The wizard re-checks live as you grant and offers a one-click **Quit & Reopen** for the grants macOS only applies after a relaunch. If a permission goes missing later, the menu bar shows **Finish permissions setup…** to reopen it — and when everything is granted, opening Wardlume lands on **Settings → Overview** instead.
 
 ## FAQ
 
