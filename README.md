@@ -10,7 +10,7 @@
 
 > Cast a watching ward over your Mac. See your AI agents work. Intruders can't.
 
-**🌐 [wardlume.github.io](https://wardlume.github.io)**: [Download](https://wardlume.github.io/download) · [Docs](https://wardlume.github.io/docs) · [Support](https://wardlume.github.io/support)
+**🌐 [wardlume.shipronin.com](https://wardlume.shipronin.com)**: [Download](https://wardlume.shipronin.com/download) · [Docs](https://wardlume.shipronin.com/docs) · [Support](https://wardlume.shipronin.com/support)
 
 **Wardlume** is a macOS menu-bar app for **botsitting** — leaving your AI coding agents (Claude Code, Cursor, …) running while you step away. It locks the keyboard, mouse, and trackpad behind a see-through shield, so the screen stays fully visible — anyone in the room can watch the agent work — but nothing can be touched. Unlock instantly with Touch ID. **No screen recording needed.**
 
@@ -149,7 +149,7 @@ Every feature is free during the free trial. Then **Wardlume Pro Lifetime** is o
 
 ## Support
 
-- 📘 **Docs & troubleshooting:** [wardlume.github.io/support](https://wardlume.github.io/support).
+- 📘 **Docs & troubleshooting:** [wardlume.shipronin.com/support](https://wardlume.shipronin.com/support).
 - 🐛 **Found a bug or have an idea?** [Open an issue](https://github.com/arpitagarwal1301/wardlume/issues/new/choose).
 - 💬 **Questions:** [Discussions](https://github.com/arpitagarwal1301/wardlume/discussions).
 
