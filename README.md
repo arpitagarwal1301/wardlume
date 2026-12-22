@@ -27,7 +27,7 @@
 - ☕ **Keeps your Mac awake** — while the ward is up, the display and system won't idle-sleep, so the ward holds and your agents keep running. On by default; toggle it in **Settings → Automation**.
 - ⏱️ **Auto-ward when idle** — optionally casts the ward after 1–15 minutes without keyboard or mouse input, with a 10-second countdown you cancel by moving the mouse. Off by default.
 - 🚀 **Launch at login** — starts quietly in the menu bar when you log in, so it's always ready. On by default; toggle it in **Settings → Automation**.
-- 🖥️ **Multi-display aware** — the ward appears on the display you activate it from. Other monitors stay visible but locked (or blacked out, your choice), and plugging or unplugging a monitor never unlocks it.
+- 🖥️ **Multi-display aware** — the ward appears on the display you activate it from. Other monitors stay visible behind an "Input locked" screen (or go black, your choice), and plugging or unplugging a monitor never unlocks it.
 - 🔒 **Local-only, and provably so** — the app is sandboxed with **no network entitlement**, so macOS blocks it from the internet. No analytics, no accounts. A separate license helper checks your trial or license, sending only an anonymous ID for your Mac (plus your key when you activate). **Settings → Overview → Privacy & trust** shows this live, and one Terminal command lets you [verify it yourself](PRIVACY.md#verify-it-yourself).
 - 🔄 **In-app updates** — signed updates via the open-source [Sparkle](https://sparkle-project.org) updater, whose downloader runs in its own sandbox. Wardlume asks once before checking automatically, and the update dialog lets you turn automatic installs on or off. You can also change both in **Settings → Advanced**.
 
@@ -39,12 +39,12 @@ Every feature is free during the **free trial** (it needs the internet once, to 
 
 ### Installer (`.pkg`)
 
-1. Download **`Wardlume-2.0.3.pkg`** from the [latest release](https://github.com/arpitagarwal1301/wardlume/releases/latest).
+1. Download **`Wardlume-2.0.4.pkg`** from the [latest release](https://github.com/arpitagarwal1301/wardlume/releases/latest).
 2. Open it and click through the installer. Wardlume lands in Applications and opens.
 
 ### Disk image (`.dmg`)
 
-1. Download `Wardlume-2.0.3.dmg` and open it.
+1. Download `Wardlume-2.0.4.dmg` and open it.
 2. Drag **Wardlume** onto **Applications**, then open it from Applications. Wardlume runs only from there, so it can update itself.
 
 > Requires **macOS 26.5 Tahoe or later** on Apple Silicon.

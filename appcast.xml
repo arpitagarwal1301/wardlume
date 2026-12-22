@@ -3,6 +3,22 @@
     <channel>
         <title>Wardlume</title>
         <item>
+            <title>2.0.4</title>
+            <pubDate>Wed, 23 Dec 2026 01:18:35 +0530</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>2.0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>The lock on every monitor</h3>
+<ul>
+<li>🖥️ <b>Every monitor shows &quot;Input locked&quot;.</b> With Live glass, a character pack or your own cover image, other monitors looked unlocked until someone touched them. They now show the see-through lock for the whole ward. Prefer them dark? Choose <b>Settings → Displays &amp; gestures → Other monitors → Black out</b>.</li>
+<li>⏱️ <b>Fixed: auto-ward right after unlocking.</b> Time spent locked no longer counts as idle time, so the countdown starts only after your full idle time has passed since you unlocked.</li>
+<li>🛡️ <b>A calmer lock screen.</b> &quot;Input locked&quot; now has a simple white shield, so the Wardlume icon appears only once, in the corner.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/arpitagarwal1301/wardlume/releases/download/v2.0.4/Wardlume-2.0.4.zip" length="4835456" type="application/octet-stream" sparkle:edSignature="FPJXwLvUxFCvwhO5XGj35/KU0lOfvwULgPN4jfIIRDfEgW3iNBD9iM2ghosqc3ZhJvDq4nSdfV+fcpENKUe1Cw=="/>
+        </item>
+        <item>
             <title>2.0.3</title>
             <pubDate>Thu, 17 Dec 2026 19:30:29 +0530</pubDate>
             <sparkle:version>18</sparkle:version>
@@ -35,28 +51,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/arpitagarwal1301/wardlume/releases/download/v2.0.2/Wardlume-2.0.2.zip" length="4771827" type="application/octet-stream" sparkle:edSignature="aLlmrIPg3OI6w6XRu3oQFPNIT+d39YKQiOfc0e3ygPwqhVczKiKAM0rVjw4ORYbLFBG538TBMObwis75b4QkCA=="/>
-        </item>
-        <item>
-            <title>2.0.1</title>
-            <pubDate>Sat, 12 Dec 2026 20:40:02 +0530</pubDate>
-            <sparkle:version>16</sparkle:version>
-            <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>Notarized, and a 7-day trial</h3>
-<ul>
-<li>✅ <b>Notarized by Apple.</b> Wardlume is signed with a verified Apple Developer ID and notarized, so it opens without security warnings. No more Open Anyway.</li>
-<li>📦 <b>Easier install.</b> The disk image shows &quot;Drag Wardlume to Applications&quot;, and Wardlume runs only from Applications, so updates and Launch at login always work. The installer (.pkg) is still the quickest way.</li>
-<li>⏳ <b>The free trial is now 7 days</b>, with every feature. Settings shows the time left in days and hours, and Wardlume reminds you 2 days and 1 day before it ends.</li>
-<li>💬 <b>Help &amp; Support</b> is one click away, in the menu bar and at the bottom of Settings.</li>
-<li>🔒 <b>The lock screen</b> shows &quot;Press ⌘⇧U to unlock&quot; straight away, with a quieter Wardlume mark in the corner.</li>
-<li>🪟 <b>Settings and prompts follow you</b> to the Space you&#x27;re on, even over a full-screen app.</li>
-<li>🐛 <b>Fixed:</b> the menu bar&#x27;s Auto-ward and Ward look submenus could appear greyed out.</li>
-<li>🍺 <b>Homebrew is retired.</b> Install from the website instead.</li>
-<li>↻ <b>On an earlier version?</b> Install 2.0.1 from the website; macOS asks for Wardlume&#x27;s permissions once more.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/arpitagarwal1301/wardlume/releases/download/v2.0.1/Wardlume-2.0.1.zip" length="4599499" type="application/octet-stream" sparkle:edSignature="L0uYz+KoQt9Y4qiuuGrw2o/fnl/A3IXQj/Zk7vtD9Gray4uAczwmRrIFSBhJRfCgFIxSmrNQQ21gh+McBtq2Bw=="/>
         </item>
     </channel>
 </rss>

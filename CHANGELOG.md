@@ -2,6 +2,11 @@
 
 Download the latest version from the [website](https://wardlume.shipronin.com/download). Wardlume updates itself.
 
+## v2.0.4 — The lock on every monitor · 2026-12-23
+- 🖥️ **Every monitor shows "Input locked".** With Live glass, a character pack or your own cover image, other monitors looked unlocked until someone touched them. They now show the see-through lock for the whole ward. Prefer them dark? Choose **Settings → Displays & gestures → Other monitors → Black out**.
+- ⏱️ **Fixed: auto-ward right after unlocking.** Time spent locked no longer counts as idle time, so the countdown starts only after your full idle time has passed since you unlocked.
+- 🛡️ **A calmer lock screen.** "Input locked" now has a simple white shield, so the Wardlume icon appears only once, in the corner.
+
 ## v2.0.3 — Light theme and accent colors · 2026-12-17
 - 🎨 **Light and dark themes.** The new **Settings → Appearance** page has **Match System**, **Light** and **Dark**. Match System is the default, so if your Mac is in Light mode, Settings is now light too. Wardlume's prompts, permission setup and update windows follow your choice; the ward itself stays dark.
 - 🟣 **Pick an accent color:** Teal, Blue, Violet or Graphite.
