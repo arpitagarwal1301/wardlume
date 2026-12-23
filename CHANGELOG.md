@@ -2,6 +2,12 @@
 
 Download the latest version from the [website](https://wardlume.shipronin.com/download). Wardlume updates itself.
 
+## v2.0.5 — Updates you'll notice · 2026-12-23
+- 🔵 **A clear sign when there's an update.** A blue dot appears on the menu bar icon, with **Update to…** at the top of its menu, and both stay until you've updated. A small card also tells you once per version. Before, the update window could open behind your other apps.
+- ⏱️ **Checks every 6 hours** instead of once a day. A check that comes due while Wardlume is locked now runs right after you unlock; it used to be skipped until the next day.
+- ↻ **Installing updates automatically?** Wardlume now offers a **Restart** as soon as the update is ready, so you don't have to quit it yourself.
+- 👋 **New installs:** setup now ends by asking whether to check for updates automatically. Your choice stays in **Settings → Advanced → Updates**.
+
 ## v2.0.4 — The lock on every monitor · 2026-12-23
 - 🖥️ **Every monitor shows "Input locked".** With Live glass, a character pack or your own cover image, other monitors looked unlocked until someone touched them. They now show the see-through lock for the whole ward. Prefer them dark? Choose **Settings → Displays & gestures → Other monitors → Black out**.
 - ⏱️ **Fixed: auto-ward right after unlocking.** Time spent locked no longer counts as idle time, so the countdown starts only after your full idle time has passed since you unlocked.

@@ -3,6 +3,23 @@
     <channel>
         <title>Wardlume</title>
         <item>
+            <title>2.0.5</title>
+            <pubDate>Wed, 23 Dec 2026 12:31:38 +0530</pubDate>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>2.0.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Updates you&#x27;ll notice</h3>
+<ul>
+<li>🔵 <b>A clear sign when there&#x27;s an update.</b> A blue dot appears on the menu bar icon, with <b>Update to…</b> at the top of its menu, and both stay until you&#x27;ve updated. A small card also tells you once per version. Before, the update window could open behind your other apps.</li>
+<li>⏱️ <b>Checks every 6 hours</b> instead of once a day. A check that comes due while Wardlume is locked now runs right after you unlock; it used to be skipped until the next day.</li>
+<li>↻ <b>Installing updates automatically?</b> Wardlume now offers a <b>Restart</b> as soon as the update is ready, so you don&#x27;t have to quit it yourself.</li>
+<li>👋 <b>New installs:</b> setup now ends by asking whether to check for updates automatically. Your choice stays in <b>Settings → Advanced → Updates</b>.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/arpitagarwal1301/wardlume/releases/download/v2.0.5/Wardlume-2.0.5.zip" length="4862935" type="application/octet-stream" sparkle:edSignature="hcQwGt59xTKtLJgIGCTHDY9iQi9nK1PAOjUS+oLa3IO14vOvA1IAaq8pLbRm9XTQaCUUllWWZ/MgNlQsoQhNDQ=="/>
+        </item>
+        <item>
             <title>2.0.4</title>
             <pubDate>Wed, 23 Dec 2026 01:18:35 +0530</pubDate>
             <sparkle:version>19</sparkle:version>
@@ -34,23 +51,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/arpitagarwal1301/wardlume/releases/download/v2.0.3/Wardlume-2.0.3.zip" length="4835436" type="application/octet-stream" sparkle:edSignature="DXQ7jRbMjdlO9VfhkoTQoedueoVE94yeQiYMpwTLQkQRN6XADNHIEcapZLYh2WATHYVimr7vQ0L/2YxcYh+GDA=="/>
-        </item>
-        <item>
-            <title>2.0.2</title>
-            <pubDate>Thu, 17 Dec 2026 17:39:06 +0530</pubDate>
-            <sparkle:version>17</sparkle:version>
-            <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>Ready for macOS 27.3</h3>
-<ul>
-<li>🔐 <b>Setup matches macOS 27.3.</b> Apple renamed the Accessibility permission to <b>System &amp; App Protection Override</b> and changed how you allow it. Setup now goes one step at a time, tells you about Apple&#x27;s red warning before it appears, and answers it line by line. Wardlume reopens by itself when you&#x27;re done. Input Monitoring comes with it, so there&#x27;s one permission to allow instead of two.</li>
-<li>🛟 <b>Fixed: a ward that didn&#x27;t block input.</b> On macOS 27.3, choosing <b>Choose Apps</b> instead of <b>Override System Protections</b> let the ward appear without locking the keyboard and mouse. Wardlume now refuses to cast that ward and shows how to fix the permission.</li>
-<li>⌨️ <b>Fixed:</b> clicking the floating setup helper stopped your typing until you closed it.</li>
-<li>✅ <b>Already set up?</b> If you allowed Wardlume before updating to macOS 27.3, there&#x27;s nothing to do.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/arpitagarwal1301/wardlume/releases/download/v2.0.2/Wardlume-2.0.2.zip" length="4771827" type="application/octet-stream" sparkle:edSignature="aLlmrIPg3OI6w6XRu3oQFPNIT+d39YKQiOfc0e3ygPwqhVczKiKAM0rVjw4ORYbLFBG538TBMObwis75b4QkCA=="/>
         </item>
     </channel>
 </rss>
