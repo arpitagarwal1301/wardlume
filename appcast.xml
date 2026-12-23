@@ -3,6 +3,27 @@
     <channel>
         <title>Wardlume</title>
         <item>
+            <title>2.0.6</title>
+            <pubDate>Thu, 24 Dec 2026 02:01:22 +0530</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>2.0.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Unlocking always works</h3>
+<ul>
+<li>🔓 <b>Unlocking always works.</b> If another app&#x27;s dialog covers the Touch ID or password prompt, Wardlume moves it aside and puts your typing in the right place. The dialog stays open for later. If it can&#x27;t be moved, the macOS lock screen takes over.</li>
+<li>🔑 <b>Fixed: Use Password.</b> It closed the prompt and left your Mac locked. Now it asks for your password.</li>
+<li>📷 <b>Intruder photo is on by default and catches more.</b> It starts once you allow the camera, and Wardlume asks once after you unlock. If you turned it off before, it stays off. It now also takes a photo when someone keeps touching your locked Mac (about 10 times in a minute) or enters a wrong password or finger 3 times.</li>
+<li>😄 <b>&quot;Gotcha!&quot;</b> Intruders see their own photo on the ward for 5 seconds. The big notice at the top is now a small one: &quot;Hands off, or smile for the camera&quot;. Turn both off in <b>Settings → Intruder photo → Tell people about the camera</b>.</li>
+<li>🎙️ <b>Guards against voice control.</b> If Siri opens while your Mac is locked, the macOS lock screen takes over. Apps that listen, like ChatGPT&#x27;s Skydive, hear only silence until you unlock. This also mutes you on calls, and macOS shows a red microphone icon. Turn it off in <b>Settings → Automation → Block voice apps while locked</b>.</li>
+<li>📞 <b>Auto-ward waits during calls.</b></li>
+<li>🛑 <b>Quit and Deactivate</b> now ask for Touch ID or your password while your Mac is locked.</li>
+<li>✂️ <b>Settings are quicker to read</b>, with clearer, shorter text on every page.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/arpitagarwal1301/wardlume/releases/download/v2.0.6/Wardlume-2.0.6.zip" length="4926775" type="application/octet-stream" sparkle:edSignature="aAo3pOk0WoweNgbJ6Zwb4MUQvj2JJLAGSsuf6e55c1XBq52NTKlfleAqlJnXWlZXYSqWC4MpCw4NyeodJFsyAA=="/>
+        </item>
+        <item>
             <title>2.0.5</title>
             <pubDate>Wed, 23 Dec 2026 12:31:38 +0530</pubDate>
             <sparkle:version>20</sparkle:version>
@@ -34,23 +55,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/arpitagarwal1301/wardlume/releases/download/v2.0.4/Wardlume-2.0.4.zip" length="4835456" type="application/octet-stream" sparkle:edSignature="FPJXwLvUxFCvwhO5XGj35/KU0lOfvwULgPN4jfIIRDfEgW3iNBD9iM2ghosqc3ZhJvDq4nSdfV+fcpENKUe1Cw=="/>
-        </item>
-        <item>
-            <title>2.0.3</title>
-            <pubDate>Thu, 17 Dec 2026 19:30:29 +0530</pubDate>
-            <sparkle:version>18</sparkle:version>
-            <sparkle:shortVersionString>2.0.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>Light theme and accent colors</h3>
-<ul>
-<li>🎨 <b>Light and dark themes.</b> The new <b>Settings → Appearance</b> page has <b>Match System</b>, <b>Light</b> and <b>Dark</b>. Match System is the default, so if your Mac is in Light mode, Settings is now light too. Wardlume&#x27;s prompts, permission setup and update windows follow your choice; the ward itself stays dark.</li>
-<li>🟣 <b>Pick an accent color:</b> Teal, Blue, Violet or Graphite.</li>
-<li>👓 <b>Easier to read.</b> Small text and button labels have more contrast, and switches line up on the right.</li>
-<li>🔐 <b>Fixed:</b> on macOS 27.3, setup for Screen Recording and Input Monitoring asked you to drag Wardlume into the list, which macOS no longer allows. It now points to the <b>+</b> button.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/arpitagarwal1301/wardlume/releases/download/v2.0.3/Wardlume-2.0.3.zip" length="4835436" type="application/octet-stream" sparkle:edSignature="DXQ7jRbMjdlO9VfhkoTQoedueoVE94yeQiYMpwTLQkQRN6XADNHIEcapZLYh2WATHYVimr7vQ0L/2YxcYh+GDA=="/>
         </item>
     </channel>
 </rss>

@@ -2,6 +2,16 @@
 
 Download the latest version from the [website](https://wardlume.shipronin.com/download). Wardlume updates itself.
 
+## v2.0.6 — Unlocking always works · 2026-12-24
+- 🔓 **Unlocking always works.** If another app's dialog covers the Touch ID or password prompt, Wardlume moves it aside and puts your typing in the right place. The dialog stays open for later. If it can't be moved, the macOS lock screen takes over.
+- 🔑 **Fixed: Use Password.** It closed the prompt and left your Mac locked. Now it asks for your password.
+- 📷 **Intruder photo is on by default and catches more.** It starts once you allow the camera, and Wardlume asks once after you unlock. If you turned it off before, it stays off. It now also takes a photo when someone keeps touching your locked Mac (about 10 times in a minute) or enters a wrong password or finger 3 times.
+- 😄 **"Gotcha!"** Intruders see their own photo on the ward for 5 seconds. The big notice at the top is now a small one: "Hands off, or smile for the camera". Turn both off in **Settings → Intruder photo → Tell people about the camera**.
+- 🎙️ **Guards against voice control.** If Siri opens while your Mac is locked, the macOS lock screen takes over. Apps that listen, like ChatGPT's Skydive, hear only silence until you unlock. This also mutes you on calls, and macOS shows a red microphone icon. Turn it off in **Settings → Automation → Block voice apps while locked**.
+- 📞 **Auto-ward waits during calls.**
+- 🛑 **Quit and Deactivate** now ask for Touch ID or your password while your Mac is locked.
+- ✂️ **Settings are quicker to read**, with clearer, shorter text on every page.
+
 ## v2.0.5 — Updates you'll notice · 2026-12-23
 - 🔵 **A clear sign when there's an update.** A blue dot appears on the menu bar icon, with **Update to…** at the top of its menu, and both stay until you've updated. A small card also tells you once per version. Before, the update window could open behind your other apps.
 - ⏱️ **Checks every 6 hours** instead of once a day. A check that comes due while Wardlume is locked now runs right after you unlock; it used to be skipped until the next day.

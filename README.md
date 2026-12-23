@@ -22,10 +22,11 @@
 - 👆 **Touch ID unlock** — rest your finger or press your unlock shortcut; falls back to your password.
 - ⌚ **Apple Watch unlock** — tap the Mac, then double-press your watch's side button. Built-in setup steps and a "Send test to watch" check are in **Settings → Lock & unlock**.
 - ⌨️ **Configurable hotkeys** — remap the activate and unlock shortcuts, with an optional no-auth emergency-exit key.
-- 📷 **Intruder photo (optional, off by default)** — one photo of anyone who fails to unlock (wrong Touch ID or password), with a notice on the ward and the camera light on. Photos stay on your Mac and auto-delete after 30 days.
+- 📷 **Intruder photo (once you allow the camera)** — a photo of anyone who keeps touching your locked Mac or keeps trying wrong passwords or fingers, with the camera light on. A small note on the ward says so, and they see their own photo. Photos stay on your Mac and auto-delete after 30 days.
 - 🎭 **Bait-and-switch reactions** — a wrong touch springs a reaction image and sound. Ships with **Silent Professional**, **Wizard**, and **Grumpy Old Man** packs, or drop in your own cover image, reaction image, and audio.
 - ☕ **Keeps your Mac awake** — while the ward is up, the display and system won't idle-sleep, so the ward holds and your agents keep running. On by default; toggle it in **Settings → Automation**.
-- ⏱️ **Auto-ward when idle** — optionally casts the ward after 1–15 minutes without keyboard or mouse input, with a 10-second countdown you cancel by moving the mouse. Off by default.
+- 🎙️ **Guards against voice control** — if Siri opens while the ward is up, the macOS lock screen takes over. Apps that listen, like ChatGPT's Skydive, hear only silence until you unlock, and macOS shows a red microphone icon. This also mutes you on calls. Turn it off in **Settings → Automation → Block voice apps while locked**.
+- ⏱️ **Auto-ward when idle** — optionally casts the ward after 1–15 minutes without keyboard or mouse input, with a 10-second countdown you cancel by moving the mouse. It waits during calls. Off by default.
 - 🚀 **Launch at login** — starts quietly in the menu bar when you log in, so it's always ready. On by default; toggle it in **Settings → Automation**.
 - 🖥️ **Multi-display aware** — the ward appears on the display you activate it from. Other monitors stay visible behind an "Input locked" screen (or go black, your choice), and plugging or unplugging a monitor never unlocks it.
 - 🔒 **Local-only, and provably so** — the app is sandboxed with **no network entitlement**, so macOS blocks it from the internet. No analytics, no accounts. A separate license helper checks your trial or license, sending only an anonymous ID for your Mac (plus your key when you activate). **Settings → Overview → Privacy & trust** shows this live, and one Terminal command lets you [verify it yourself](PRIVACY.md#verify-it-yourself).
@@ -39,12 +40,12 @@ Every feature is free during the **free trial** (it needs the internet once, to 
 
 ### Installer (`.pkg`)
 
-1. Download **`Wardlume-2.0.5.pkg`** from the [latest release](https://github.com/arpitagarwal1301/wardlume/releases/latest).
+1. Download **`Wardlume-2.0.6.pkg`** from the [latest release](https://github.com/arpitagarwal1301/wardlume/releases/latest).
 2. Open it and click through the installer. Wardlume lands in Applications and opens.
 
 ### Disk image (`.dmg`)
 
-1. Download `Wardlume-2.0.5.dmg` and open it.
+1. Download `Wardlume-2.0.6.dmg` and open it.
 2. Drag **Wardlume** onto **Applications**, then open it from Applications. Wardlume runs only from there, so it can update itself.
 
 > Requires **macOS 26.5 Tahoe or later** on Apple Silicon.
@@ -67,7 +68,7 @@ On first launch a **guided setup** (built on [PermissionPilot](https://github.co
 | **Accessibility** (macOS 27.3 and later: **System & App Protection Override**) | Lock the keyboard, mouse, and trackpad |
 | **Input Monitoring** | Detect intrusion attempts |
 | **Screen Recording** *(optional)* | Only for the **Live glass** look: render the live desktop through refracting glass (never saved or transmitted). The default Clear glass doesn't need it. |
-| **Camera** *(optional)* | Only for **Intruder photo** (off by default) |
+| **Camera** *(optional)* | Only for **Intruder photo** |
 
 Choose Live glass later and Wardlume explains what Screen Recording is used for before macOS asks; the look switches once the grant takes effect (after one Quit & Reopen). If Screen Recording is ever turned off, the ward simply uses Clear glass and stays locked.
 
@@ -84,7 +85,7 @@ Clicking **Enable** adds Wardlume to that permission's list in System Settings, 
 <details>
 <summary><b>Does Wardlume take photos of people?</b></summary>
 
-Only if you turn on **Intruder photo** (off by default), and then only when someone **fails to unlock**: a wrong Touch ID until macOS gives up, or a wrong password. Never when they just cancel, never covertly: the camera light always shows, and the ward says "Failed unlocks are photographed".
+Only if you allow the camera for **Intruder photo**, and then only while your Mac is locked and someone **keeps touching it** (about 10 times in a minute) or **keeps trying to unlock it** (a wrong password or finger 3 times). Never covertly: the camera light always shows, a small note on the ward says so, and it shows them their photo for 5 seconds. The camera is off until then.
 
 Photos stay on your Mac and can't leave it, because the app has no internet access. They're deleted after 30 days by default. See them in **Settings → Intruder photo** after you unlock, where **Open in Finder** shows the folder.
 </details>
