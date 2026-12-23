@@ -93,7 +93,7 @@ A network monitor such as **[LuLu](https://objective-see.org/products/lulu.html)
 
 ## This website
 
-The website (wardlume.shipronin.com) counts visits with [GoatCounter](https://www.goatcounter.com), a privacy-friendly service run from Ireland. It sets **no cookies** and stores **no IP address** or other personal identifier. It records, in aggregate: which page was opened, the site you came from, your browser and screen size, your country, and clicks on buttons such as Download and Buy. This helps decide what to improve. The Wardlume app sends nothing to it.
+The website (wardlume.shipronin.com) counts visits with [GoatCounter](https://www.goatcounter.com), a privacy-friendly service run from Ireland. It sets **no cookies** and stores **no IP address** or other personal identifier. It records, in aggregate: which page was opened, the site you came from, your browser and screen size, your country, clicks on buttons such as Download and Buy, whether the demo was tried, and which sections of the home page were reached. This helps decide what to improve. The Wardlume app sends nothing to it.
 
 To leave yourself out, open any page with `#toggle-goatcounter` at the end of the address, or use an ad blocker.
 
