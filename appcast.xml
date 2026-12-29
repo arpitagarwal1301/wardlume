@@ -3,6 +3,23 @@
     <channel>
         <title>Wardlume</title>
         <item>
+            <title>2.0.7</title>
+            <pubDate>Tue, 29 Dec 2026 21:14:24 +0530</pubDate>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>2.0.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Works on macOS 15 and later</h3>
+<ul>
+<li>💻 <b>Wardlume now runs on macOS 15 Sequoia and later</b>, on Apple Silicon. Earlier versions needed macOS 26.5, so older macOS 26 versions work now too.</li>
+<li>⌚ <b>Clearer when macOS turns your Apple Watch down.</b> macOS sometimes wants your password before the watch can unlock again. The lock screen then stops offering the watch, and a card tells you what to do after you unlock.</li>
+<li>🧭 <b>Apple Watch settings are easier to follow</b>, with one clear next step at a time.</li>
+<li>📦 <b>The installer (.pkg) checks your Mac first</b>, so it won&#x27;t install on a Mac that can&#x27;t run Wardlume.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/arpitagarwal1301/wardlume/releases/download/v2.0.7/Wardlume-2.0.7.zip" length="4945204" type="application/octet-stream" sparkle:edSignature="3cRbhkSsfRUbmgN/uy+0473thzFGoeC3W+YybYlRla6D8SfaymyU2jvIOJPCb9D/o0/mMoGGJJYzKJgDQbj2Cg=="/>
+        </item>
+        <item>
             <title>2.0.6</title>
             <pubDate>Thu, 24 Dec 2026 02:01:22 +0530</pubDate>
             <sparkle:version>21</sparkle:version>

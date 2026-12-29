@@ -2,6 +2,12 @@
 
 Download the latest version from the [website](https://wardlume.shipronin.com/download). Wardlume updates itself.
 
+## v2.0.7 — Works on macOS 15 and later · 2026-12-29
+- 💻 **Wardlume now runs on macOS 15 Sequoia and later**, on Apple Silicon. Earlier versions needed macOS 26.5, so older macOS 26 versions work now too.
+- ⌚ **Clearer when macOS turns your Apple Watch down.** macOS sometimes wants your password before the watch can unlock again. The lock screen then stops offering the watch, and a card tells you what to do after you unlock.
+- 🧭 **Apple Watch settings are easier to follow**, with one clear next step at a time.
+- 📦 **The installer (.pkg) checks your Mac first**, so it won't install on a Mac that can't run Wardlume.
+
 ## v2.0.6 — Unlocking always works · 2026-12-24
 - 🔓 **Unlocking always works.** If another app's dialog covers the Touch ID or password prompt, Wardlume moves it aside and puts your typing in the right place. The dialog stays open for later. If it can't be moved, the macOS lock screen takes over.
 - 🔑 **Fixed: Use Password.** It closed the prompt and left your Mac locked. Now it asks for your password.

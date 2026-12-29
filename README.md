@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/arpitagarwal1301/wardlume/releases/latest"><img src="https://img.shields.io/github/v/release/arpitagarwal1301/wardlume?style=flat-square&label=download" alt="Latest release"></a>
-  <img src="https://img.shields.io/badge/platform-macOS%2026.5+-lightgrey.svg?style=flat-square" alt="Platform: macOS 26.5+">
+  <img src="https://img.shields.io/badge/platform-macOS%2015+-lightgrey.svg?style=flat-square" alt="Platform: macOS 15+">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary-blue?style=flat-square" alt="License: proprietary"></a>
 </p>
 
@@ -40,15 +40,15 @@ Every feature is free during the **free trial** (it needs the internet once, to 
 
 ### Installer (`.pkg`)
 
-1. Download **`Wardlume-2.0.6.pkg`** from the [latest release](https://github.com/arpitagarwal1301/wardlume/releases/latest).
+1. Download **`Wardlume-2.0.7.pkg`** from the [latest release](https://github.com/arpitagarwal1301/wardlume/releases/latest).
 2. Open it and click through the installer. Wardlume lands in Applications and opens.
 
 ### Disk image (`.dmg`)
 
-1. Download `Wardlume-2.0.6.dmg` and open it.
+1. Download `Wardlume-2.0.7.dmg` and open it.
 2. Drag **Wardlume** onto **Applications**, then open it from Applications. Wardlume runs only from there, so it can update itself.
 
-> Requires **macOS 26.5 Tahoe or later** on Apple Silicon.
+> Requires **macOS 15 Sequoia or later** on Apple Silicon.
 
 ## Usage
 
